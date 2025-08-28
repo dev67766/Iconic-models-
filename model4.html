@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya, 24 – Private Call</title>
+  <style>
+    body{margin:0;font-family:Arial;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center;}
+    header{padding:30px 15px;} header img{width:120px;height:120px;border-radius:50%;margin-bottom:10px;border:3px solid #fff;}
+    h1{font-size:1.8rem;margin:5px 0}.stars{color:gold;font-size:1.2rem}
+    .cta{margin:20px 0}.cta a{background:#ff3333;color:#fff;padding:14px 30px;border-radius:30px;font-size:1.2rem;font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,0.4)}
+    .refund{color:#00ffae;font-weight:bold;margin:10px 0}.timer{margin:15px auto;font-size:1rem;background:#111;display:inline-block;padding:8px 15px;border-radius:20px;color:#ffcc00}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:25px 15px}
+    .gallery img{width:100%;border-radius:10px}
+    .testimonials,.faq{background:rgba(0,0,0,0.4);padding:20px;margin:20px 15px;border-radius:10px;text-align:left}
+    .testimonials h2,.faq h2{text-align:center;margin-bottom:15px;color:#00ffae}.testimonial{margin-bottom:12px;font-size:0.95rem;color:#ddd}
+    .faq-item h3{color:#ffcc00;margin-bottom:5px}.faq-item p{color:#ccc;margin:0}
+    footer{margin:20px 0 80px;font-size:0.8rem;color:#bbb}
+    .sticky-cta{position:fixed;bottom:0;left:0;right:0;background:#ff0066;color:#fff;padding:14px;font-weight:bold;text-align:center}
+    .sticky-cta a{color:#fff;text-decoration:none}
+    .popup{position:fixed;bottom:90px;left:20px;background:#1e1e1e;padding:12px 18px;border-radius:12px;font-size:0.9rem;color:#fff;display:none;z-index:2000}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.supaimg.com/9b42e5fe-1210-434c-bbda-9a1d84277b80.jpg" alt="Ananya">
+    <h1>Ananya, 19 🇮🇳</h1>
+    <div class="stars">⭐⭐⭐⭐⭐ (5/5)</div>
+    <p>Desi • Cute • Loves Heart-to-Heart Talks ❤️</p>
+    <div class="cta"><a href="https://payments.cashfree.com/forms?code=tsriF">Start Call Now – ₹299</a></div>
+    <div class="refund">✅ 100% Refund Guarantee if call doesn’t start</div>
+    <div class="timer">⏳ Offer Ends in <span id="countdown">10:00</span></div>
+  </header>
+
+  <section class="gallery">
+    <img src="https://i.supaimg.com/9b42e5fe-1210-434c-bbda-9a1d84277b80.jpg" alt="Ananya 1">
+    <img src="https://i.supaimg.com/540e6597-821a-4cb8-b75e-10f90f8e5784.jpg" alt="Ananya 2">
+    <img src="https://i.supaimg.com/d4f66abd-81d1-4780-8553-7209a30b98b3.jpg" alt="Ananya 3">
+  </section>
+
+  <section class="testimonials">
+    <h2>What People Say 💬</h2>
+    <div class="testimonial">“Asli desi feel aayi, ekdum natural baat.” – Rakesh, Patna</div>
+    <div class="testimonial">“Dil se baat hui, ekdum relax ho gaya.” – Sagar, Chandigarh</div>
+    <div class="testimonial">“Refund tension free, instantly connect ho gaya.” – Varun, Delhi</div>
+  </section>
+
+  <section class="faq">
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item"><h3>Safe hai?</h3><p>✅ Bilkul safe & private environment.</p></div>
+    <div class="faq-item"><h3>Refund kitne time me?</h3><p>✅ Agar call connect na ho toh 5 min me refund.</p></div>
+  </section>
+
+  <footer><p>© 2025 Iconic Models</p></footer>
+  <div class="sticky-cta"><a href="https://payments.cashfree.com/forms?code=tsriF">💖 Start Private Call Now – ₹299 (Refundable)</a></div>
+  <div class="popup" id="popup">Rohit from Delhi just paid ₹299 💳</div>
+
+  <script>
+    // Timer
+    let countdown=document.getElementById('countdown');let time=600;
+    setInterval(()=>{let m=Math.floor(time/60),s=time%60;s=s<10?'0'+s:s;countdown.textContent=m+":"+s;if(time>0)time--;},1000);
+
+    // FOMO Popup
+    const popup=document.getElementById("popup");
+    const actions=["just paid ₹299 💳","started a call with Ananya 💕","got instant refund ✅"];
+    const names=["Rohit","Aman","Suresh","Piyush","Arjun","Rajat"];
+    const cities=["Delhi","Mumbai","Patna","Jaipur","Bangalore","Chennai"];
+    function showPopup(){const n=names[Math.floor(Math.random()*names.length)];
+      const c=cities[Math.floor(Math.random()*cities.length)];
+      const a=actions[Math.floor(Math.random()*actions.length)];
+      popup.innerText=`${n} from ${c} ${a}`;popup.style.display="block";
+      setTimeout(()=>popup.style.display="none",4000);}
+    setInterval(showPopup,6000);
+  </script>
+</body>
+</html>

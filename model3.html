@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neha, 22 – Private Call</title>
+  <style>
+    body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff9a9e,#fad0c4);color:#fff;text-align:center;}
+    header{padding:30px 15px;} header img{width:120px;height:120px;border-radius:50%;margin-bottom:10px;border:3px solid #fff;}
+    h1{font-size:1.8rem;margin:5px 0}.stars{color:gold;font-size:1.2rem}
+    .cta{margin:20px 0}.cta a{background:#ff3333;color:#fff;padding:14px 30px;border-radius:30px;font-size:1.2rem;font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,0.4)}
+    .refund{color:#00ffae;font-weight:bold;margin:10px 0}.timer{margin:15px auto;font-size:1rem;background:#111;display:inline-block;padding:8px 15px;border-radius:20px;color:#ffcc00}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:25px 15px}
+    .gallery img{width:100%;border-radius:10px}
+    .testimonials,.faq{background:rgba(0,0,0,0.4);padding:20px;margin:20px 15px;border-radius:10px;text-align:left}
+    .testimonials h2,.faq h2{text-align:center;margin-bottom:15px;color:#00ffae}.testimonial{margin-bottom:12px;font-size:0.95rem;color:#ddd}
+    .faq-item h3{color:#ffcc00;margin-bottom:5px}.faq-item p{color:#ccc;margin:0}
+    footer{margin:20px 0 80px;font-size:0.8rem;color:#bbb}
+    .sticky-cta{position:fixed;bottom:0;left:0;right:0;background:#ff0066;color:#fff;padding:14px;font-weight:bold;text-align:center}
+    .sticky-cta a{color:#fff;text-decoration:none}
+    .popup{position:fixed;bottom:90px;left:20px;background:#1e1e1e;padding:12px 18px;border-radius:12px;font-size:0.9rem;color:#fff;display:none;z-index:2000}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.supaimg.com/052615a7-e441-44ce-8689-74a2fa2c8771.jpg" alt="Neha">
+    <h1>Neha, 19 🇮🇳</h1>
+    <div class="stars">⭐⭐⭐⭐⭐ (4.8/5)</div>
+    <p>Modern • Talkative • College Crush Vibes 💕</p>
+    <div class="cta"><a href="https://payments.cashfree.com/forms?code=tsriF">Start Call Now – ₹299</a></div>
+    <div class="refund">✅ 100% Refund Guarantee if call doesn’t start</div>
+    <div class="timer">⏳ Offer Ends in <span id="countdown">10:00</span></div>
+  </header>
+
+  <section class="gallery">
+    <img src="https://i.supaimg.com/052615a7-e441-44ce-8689-74a2fa2c8771.jpg" alt="Neha 1">
+    <img src="https://i.supaimg.com/ab81778b-796f-4d46-9c6e-795182667ba9.jpg" alt="Neha 2">
+    <img src="https://i.supaimg.com/0d486da5-2de8-4b01-8e1e-3e1ebe8ea10e.jpg" alt="Neha 3">
+  </section>
+
+  <section class="testimonials">
+    <h2>What People Say 💬</h2>
+    <div class="testimonial">“College wali crush wali feel aayi 😍.” – Karan, Pune</div>
+    <div class="testimonial">“Masti aur hasi, time ka pata hi nahi chala.” – Rishabh, Lucknow</div>
+    <div class="testimonial">“Refund option dekh ke tension free ho gaya.” – Sameer, Delhi</div>
+  </section>
+
+  <section class="faq">
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item"><h3>₹299 refundable hai?</h3><p>✅ Yes, agar call connect nahi hota toh full refund.</p></div>
+    <div class="faq-item"><h3>Safe hai?</h3><p>✅ 100% secure aur private call.</p></div>
+    <div class="faq-item"><h3>Kitni der me connect hota hai?</h3><p>✅ Payment ke turant baad call start.</p></div>
+  </section>
+
+  <footer><p>© 2025 Iconic Models</p></footer>
+  <div class="sticky-cta"><a href="https://payments.cashfree.com/forms?code=tsriF">💖 Start Private Call Now – ₹299 (Refundable)</a></div>
+  <div class="popup" id="popup">Kunal from Pune just started a call 💕</div>
+
+  <script>
+    // Timer
+    let countdown=document.getElementById('countdown');let time=600;
+    setInterval(()=>{let m=Math.floor(time/60),s=time%60;s=s<10?'0'+s:s;countdown.textContent=m+":"+s;if(time>0)time--;},1000);
+
+    // FOMO Popup
+    const popup=document.getElementById("popup");
+    const actions=["just paid ₹299 💳","started a call with Neha 💕","got instant refund ✅"];
+    const names=["Kunal","Rohit","Vikas","Aman","Deepak","Manish"];
+    const cities=["Delhi","Mumbai","Pune","Lucknow","Bangalore","Kolkata"];
+    function showPopup(){const n=names[Math.floor(Math.random()*names.length)];
+      const c=cities[Math.floor(Math.random()*cities.length)];
+      const a=actions[Math.floor(Math.random()*actions.length)];
+      popup.innerText=`${n} from ${c} ${a}`;popup.style.display="block";
+      setTimeout(()=>popup.style.display="none",4000);}
+    setInterval(showPopup,6000);
+  </script>
+</body>
+</html>

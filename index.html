@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ICONIC MODELS 💎 Premium Private Connections</title>
+  <style>
+    body { margin:0; font-family:'Segoe UI',Arial,sans-serif; background:#0b0b17; color:#fff; overflow-x:hidden; }
+    
+    /* Hero */
+    header { text-align:center; padding:100px 20px 90px; background:linear-gradient(135deg,#6a11cb,#ff4081); }
+    header h1 { font-size:3.2rem; font-weight:900; color:#fff; letter-spacing:1px; margin-bottom:20px; }
+    header p { font-size:1.3rem; color:#ffe6ee; margin-bottom:35px; }
+    .cta a { 
+      background:#fff; color:#ff1744; padding:15px 32px; border-radius:35px; 
+      text-decoration:none; font-weight:bold; margin:0 12px; 
+      box-shadow:0 4px 12px rgba(0,0,0,0.4); display:inline-block; transition:0.3s;
+    }
+    .cta a:hover { transform:scale(1.05); }
+    .cta a.secondary { background:#ff1744; color:#fff; }
+
+    .mini-bar { 
+      margin:45px auto 55px; background:#1e1e2f; padding:14px 24px; border-radius:10px; 
+      font-size:1.05rem; box-shadow:0 3px 10px rgba(0,0,0,0.5); display:inline-block;
+    }
+    .mini-bar span { font-weight:bold; color:#0f0; }
+
+    .arrow { font-size:2rem; animation:bounce 1.5s infinite; color:#ffe6ee; margin-top:20px; }
+    @keyframes bounce { 0%,20%,50%,80%,100%{transform:translateY(0);} 40%{transform:translateY(-10px);} 60%{transform:translateY(-5px);} }
+
+    /* Hero Popup FOMO */
+    .hero-popup { 
+      position:absolute; top:20px; right:20px; 
+      background:#1e1e1e; color:#fff; padding:10px 15px; border-radius:8px; 
+      font-size:0.9rem; box-shadow:0 4px 12px rgba(0,0,0,0.6); display:none; 
+      animation:fadein 0.5s; 
+    }
+    @keyframes fadein { from{opacity:0; transform:translateY(-10px);} to{opacity:1; transform:translateY(0);} }
+
+    /* Live Section */
+    .live-section { background:#121225; padding:50px 20px; text-align:center; box-shadow:inset 0 0 30px rgba(255,64,129,0.2); }
+    .live-feed { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; }
+    .feed-box { background:#1e1e2f; padding:25px 30px; border-radius:12px; min-width:220px; flex:1; text-align:center; font-size:1.2rem; box-shadow:0 4px 12px rgba(0,0,0,0.5); }
+    .feed-box span { display:block; font-size:1.6rem; font-weight:bold; margin-top:5px; }
+    .feed-box.online span { color:#0f0; }
+    .feed-box.chats span { color:#00e5ff; }
+    .feed-box.payments span { color:#ff4081; }
+
+    /* Profiles */
+    .profiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:30px; padding:60px 50px; }
+    .profile { background:#1e1e1e; border-radius:15px; padding:20px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.6); transition:0.3s; position:relative; }
+    .profile:hover { transform:translateY(-8px); }
+    .online-dot { position:absolute; top:15px; left:15px; width:12px; height:12px; background:#0f0; border-radius:50%; box-shadow:0 0 10px #0f0; }
+    .profile img { width:100%; border-radius:12px; height:250px; object-fit:cover; }
+    .profile a { display:inline-block; margin-top:15px; background:#ff4081; color:#fff; padding:12px 22px; border-radius:25px; text-decoration:none; font-weight:bold; }
+
+    /* Testimonials */
+    .testimonials { padding:60px 20px; text-align:center; background:#121225; }
+    .testimonials h2 { margin-bottom:30px; color:#ff4081; }
+    .testimonial-box { max-width:600px; margin:auto; background:#1e1e1e; padding:25px; border-radius:12px; font-style:italic; box-shadow:0 4px 12px rgba(0,0,0,0.5); min-height:100px; }
+    .testimonial-author { margin-top:10px; font-weight:bold; color:#ff4081; }
+
+    /* FAQ */
+    .faq { padding:60px 20px; max-width:700px; margin:auto; }
+    .faq h2 { text-align:center; color:#ff4081; margin-bottom:30px; }
+    .faq-item { background:#1e1e1e; margin:15px 0; padding:18px; border-radius:12px; cursor:pointer; box-shadow:0 3px 6px rgba(0,0,0,0.4); }
+    .faq-item h3 { margin:0; font-size:1.1rem; }
+    .faq-item p { display:none; margin-top:10px; font-size:0.95rem; color:#ccc; line-height:1.4; }
+
+    /* Footer */
+    footer { background:#000; padding:30px 20px; font-size:0.9rem; color:#777; text-align:center; }
+    footer a { color:#ff4081; margin:0 10px; text-decoration:none; }
+
+    /* Sticky Bar */
+    .become-model { position:fixed; bottom:0; width:100%; background:#2c2c2c; text-align:center; padding:12px; font-size:1rem; z-index:100; }
+    .become-model a { color:#ff1744; font-weight:bold; text-decoration:none; }
+
+    /* Popup */
+    .popup { position:fixed; bottom:120px; left:20px; background:#1e1e1e; color:#fff; padding:15px 20px; border-radius:12px; font-size:0.9rem; box-shadow:0 4px 12px rgba(0,0,0,0.6); display:none; animation:fadein 0.5s; z-index:200; }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <header>
+    <h1>ICONIC MODELS 💎</h1>
+    <p>150+ Real Girls Online | Private Video Calls | First Call <strong style="color:#0f0;">₹299 Refundable</strong></p>
+    <div class="cta">
+      <a href="#profiles">View Girls 🔥</a>
+      <a href="#profiles" class="secondary">Start Now for ₹299 💳</a>
+    </div>
+    <div class="mini-bar">
+      🔴 <span id="miniGirls">152</span> Girls Online | 
+      💬 <span id="miniChats">298</span> Active Chats | 
+      💳 Last Payment <span id="miniPay">2</span> min ago
+    </div>
+    <div class="arrow">⬇</div>
+    <div class="hero-popup" id="heroPopup">Rohit from Delhi just joined 🔥</div>
+  </header>
+
+  <!-- Live Section -->
+  <section class="live-section">
+    <div class="live-feed">
+      <div class="feed-box online" id="usersOnline">Girls Online<span>152</span></div>
+      <div class="feed-box chats" id="usersChatting">Active Chats<span>298</span></div>
+      <div class="feed-box payments" id="lastPayment">Last Payment<span>₹299</span></div>
+    </div>
+  </section>
+
+  <!-- Profiles -->
+  <section id="profiles" class="profiles">
+    <div class="profile">
+      <div class="online-dot"></div>
+      <img src="https://i.supaimg.com/1e493ace-23f9-4916-9a83-25de824d364e.jpg" alt="Model1">
+      <h3>Priya, 22 🇮🇳</h3>
+      <a href="model1.html">View Profile</a>
+    </div>
+    <div class="profile">
+      <div class="online-dot"></div>
+      <img src="https://i.supaimg.com/a0441bed-4755-4a56-8510-d0ddb2414958.jpg" alt="Model2">
+      <h3>Simran, 23 🇮🇳 </h3>
+      <a href="model2.html">View Profile</a>
+    </div>
+      <div class="profile">
+      <div class="online-dot"></div>
+      <img src="https://i.supaimg.com/052615a7-e441-44ce-8689-74a2fa2c8771.jpg" alt="Model2">
+      <h3>Neha, 19 🇮🇳 </h3>
+      <a href="model3.html">View Profile</a>
+    </div>
+        </div>
+      <div class="profile">
+      <div class="online-dot"></div>
+      <img src="https://i.supaimg.com/9b42e5fe-1210-434c-bbda-9a1d84277b80.jpg" alt="Model2">
+      <h3>Ananya, 19 🇮🇳 </h3>
+      <a href="model4.html">View Profile</a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial-box" id="testimonial">
+      "I made my first call in 2 mins, totally worth it 😍"
+      <div class="testimonial-author">– Rahul</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h3>Why ₹299 deposit?</h3>
+      <p>This ensures only genuine users. It’s <span style="color:#0f0;">Refundable</span> if your first call doesn’t start.</p>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h3>Is it safe?</h3>
+      <p>Yes, 100% safe with Paytm / UPI / GPay / PhonePe. We don’t store your details.</p>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h3>Why is Model Signup ₹499 Non-refundable?</h3>
+      <p>Because setting up your profile & promotion costs us money. It’s a one-time fee.</p>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <h3>How much can models earn?</h3>
+      <p>Models earn upto ₹25,000 per month depending on chats and hours spent online.</p>
+    </div>
+  </section>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> | 
+    <a href="refund.html">Refund Policy</a> | 
+    <a href="terms.html">Terms & Conditions</a> |
+    <a href="model_signup.html">Become a Model</a>
+    <p>© 2025 Iconic Models – All Rights Reserved</p>
+  </footer>
+
+  <!-- Sticky Bar -->
+  <div class="become-model">
+    💃 Want to earn? <a href="model_signup.html">Become a Model – Pay ₹499 (Non-refundable)</a>
+  </div>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">Rohit from Mumbai just paid ₹299 💳</div>
+
+  <script>
+    // Mini live bar
+    function updateMiniBar(){
+      document.getElementById("miniGirls").innerText = 140+Math.floor(Math.random()*30);
+      document.getElementById("miniChats").innerText = 280+Math.floor(Math.random()*40);
+      document.getElementById("miniPay").innerText = Math.floor(Math.random()*5+1);
+    }
+    setInterval(updateMiniBar,5000);
+
+    // Hero popup rotation
+    const heroPopup = document.getElementById("heroPopup");
+    const heroNames = ["Rohit","Aman","Vikas","Kunal","Sameer","Aditya","Yash","Nikhil"];
+    const heroCities = ["Delhi","Mumbai","Pune","Jaipur","Bangalore","Hyderabad"];
+    function showHeroPopup(){
+      const name = heroNames[Math.floor(Math.random()*heroNames.length)];
+      const city = heroCities[Math.floor(Math.random()*heroCities.length)];
+      heroPopup.innerText = name+" from "+city+" just joined 🔥";
+      heroPopup.style.display="block";
+      setTimeout(()=>{heroPopup.style.display="none";},4000);
+    }
+    setInterval(showHeroPopup,9000);
+
+    // Live stats
+    function randomizeStats() {
+      document.getElementById("usersOnline").querySelector("span").innerText = (140 + Math.floor(Math.random()*30));
+      document.getElementById("usersChatting").querySelector("span").innerText = (280 + Math.floor(Math.random()*40));
+      document.getElementById("lastPayment").querySelector("span").innerText = "₹299 ("+Math.floor(Math.random()*5+1)+"m ago)";
+    }
+    setInterval(randomizeStats, 5000);
+
+    // Testimonials rotate
+    const testimonials = [
+      {text:"I made my first call in 2 mins, totally worth it 😍",author:"– Rahul"},
+      {text:"Best chat ever, feels real 💕",author:"– Sandeep"},
+      {text:"Refundable system gave me confidence to try.",author:"– Amit"},
+      {text:"So many choices, loved it 🔥",author:"– Karan"},
+      {text:"Call started instantly, amazing experience!",author:"– Ankur"},
+      {text:"Super safe and private, I trust it now.",author:"– Vivek"},
+      {text:"I even tried model signup, profile live in 1 day.",author:"– Sneha"},
+      {text:"This site feels legit compared to others.",author:"– Akash"}
+    ];
+    let index=0;
+    function rotateTestimonial(){
+      const t = testimonials[index];
+      document.getElementById("testimonial").innerHTML = `"${t.text}"<div class="testimonial-author">${t.author}</div>`;
+      index=(index+1)%testimonials.length;
+    }
+    setInterval(rotateTestimonial,4000);
+
+    // FAQ toggle
+    function toggleFAQ(el){
+      const p = el.querySelector("p");
+      p.style.display = p.style.display==="block" ? "none" : "block";
+    }
+
+    // Bottom popups
+    const popup = document.getElementById("popup");
+    const names = ["Rohit","Aman","Vikas","Kunal","Sameer","Aditya","Nikhil","Harsh","Manoj","Piyush","Raj","Yash"];
+    const cities = ["Delhi","Mumbai","Bangalore","Pune","Kolkata","Jaipur","Lucknow","Chennai","Hyderabad","Indore","Chandigarh","Ahmedabad"];
+    function showPopup(){
+      const name = names[Math.floor(Math.random()*names.length)];
+      const city = cities[Math.floor(Math.random()*cities.length)];
+      popup.innerText = name + " from " + city + " just paid ₹299 💳";
+      popup.style.display = "block";
+      setTimeout(()=>{popup.style.display="none";},4000);
+    }
+    setInterval(showPopup,7000);
+  </script>
+</body>
+</html>
